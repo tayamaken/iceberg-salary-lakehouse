@@ -1,0 +1,8 @@
+pyspark==3.5.7
+pyiceberg[sql-sqlite,pyarrow]==0.10.0
+pyarrow==21.0.0
+pandas==2.3.3
+numpy==2.2.6
+reportlab==4.4.4
+pytest==8.4.2
+pypdf==6.1.1

@@ -1,0 +1,51 @@
+{
+  "source_project": "../java-vacancy-analysis",
+  "purpose": "Unmodified HW3 source and result copies for complete independent comparison",
+  "files": [
+    {
+      "path": "mapreduce/skill_pairs.csv",
+      "sha256": "939774ba3609a093ee33edb348e2528414206c801f38dcb46d2d561e7e1b7847",
+      "bytes": 539650
+    },
+    {
+      "path": "mapreduce/skill_triples.csv",
+      "sha256": "5ae288635038adedb298b985083ea8359055c39c813a4497f78362d29859c3ba",
+      "bytes": 4638772
+    },
+    {
+      "path": "mapreduce/skills.csv",
+      "sha256": "c06379103ede73c0eb3f10f1e1ac9303238825b709fd676a27fbddefc781f90f",
+      "bytes": 26660
+    },
+    {
+      "path": "salary/skill_combinations/pairs_salary.csv",
+      "sha256": "4e1a523476e6f3b0ca7b9265a4232cdad4c6704bb59e63eca42870b01bc018ef",
+      "bytes": 99065
+    },
+    {
+      "path": "salary/skill_combinations/skills_salary.csv",
+      "sha256": "0a9fed5a18ebffbb389045a89ea2e343e7807bf77bbd6d198d14fab167a5c5c8",
+      "bytes": 10069
+    },
+    {
+      "path": "salary/skill_combinations/triples_salary.csv",
+      "sha256": "1a064a334eeb30c5d8c8ecaf37e676f58be6231ef8a77d839eeb969cd5ca1577",
+      "bytes": 365529
+    },
+    {
+      "path": "src/mapreduce.py",
+      "sha256": "3fa8437bc9bf78aaa54a9d6995255ac1b7109ed1829099d93c94e47aec82162f",
+      "bytes": 4224
+    },
+    {
+      "path": "src/prepare_data.py",
+      "sha256": "e38a0e6c05ea0134d6bb7d4712299502956aec13fbe130ba100ac2a85cb5922b",
+      "bytes": 1694
+    },
+    {
+      "path": "src/salary_skill_combinations.py",
+      "sha256": "2502abbc5670f8e7f19a339cfacbbdb597223a958b73aed0ce4443c2a5c02a2c",
+      "bytes": 6816
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+﻿stack_size,skills,vacancy_count,salary_count,median_salary,min_salary_count
+2,"[""kafka"", ""spring""]",132,36,300000.0,30
+2,"[""kafka"", ""kotlin""]",207,34,300000.0,30
+2,"[""java"", ""microservices""]",112,31,300000.0,30
+2,"[""kafka"", ""rabbitmq""]",243,31,300000.0,30
+2,"[""docker"", ""rabbitmq""]",194,50,290000.0,30
+2,"[""docker"", ""spring""]",141,30,288550.0,30
+2,"[""rabbitmq"", ""spring boot""]",176,44,287500.0,30
+2,"[""kotlin"", ""spring boot""]",176,58,285000.0,30
+2,"[""rabbitmq"", ""spring framework""]",202,34,282500.0,30
+2,"[""java"", ""rabbitmq""]",391,66,280000.0,30

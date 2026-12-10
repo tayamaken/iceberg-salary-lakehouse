@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "checks": {
+    "bronze_all_string": true,
+    "bronze_count": true,
+    "silver_count": true,
+    "silver_month_partition": true,
+    "at_least_four_quality_rules": true,
+    "hw3_salary_exact_reproduction": true,
+    "hw3_demand_exact_reproduction": true,
+    "different_snapshots": true,
+    "at_least_two_snapshots": true,
+    "same_stacks": true,
+    "same_counts": true,
+    "threshold30": true,
+    "threshold10": true,
+    "old_medians_preserved": true,
+    "new_medians_appear": true,
+    "baseline_checksums": true,
+    "gold_vs_hw3_frequencies_1": true,
+    "gold_vs_hw3_frequencies_2": true,
+    "gold_vs_hw3_frequencies_3": true,
+    "data_files_exist": true,
+    "parquet_data_files": true
+  },
+  "unique_data_files": 16
+}

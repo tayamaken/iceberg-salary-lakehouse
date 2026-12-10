@@ -1,0 +1,11 @@
+﻿stack_size,skills,vacancy_count,salary_count,median_salary,min_salary_count
+3,"[""docker"", ""java"", ""rabbitmq""]",183,44,300000.0,30
+3,"[""postgresql"", ""rabbitmq"", ""spring boot""]",126,35,300000.0,30
+3,"[""docker"", ""rabbitmq"", ""spring boot""]",104,33,300000.0,30
+3,"[""docker"", ""postgresql"", ""rabbitmq""]",133,32,300000.0,30
+3,"[""java"", ""kafka"", ""kotlin""]",196,30,300000.0,30
+3,"[""java"", ""kafka"", ""rabbitmq""]",232,30,300000.0,30
+3,"[""java"", ""rabbitmq"", ""spring boot""]",173,43,290000.0,30
+3,"[""kafka"", ""kubernetes"", ""spring framework""]",159,31,290000.0,30
+3,"[""docker"", ""postgresql"", ""spring boot""]",183,50,288550.0,30
+3,"[""java"", ""kubernetes"", ""spring boot""]",179,37,287100.0,30

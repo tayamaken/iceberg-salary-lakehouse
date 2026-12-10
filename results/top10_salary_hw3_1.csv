@@ -1,0 +1,11 @@
+﻿stack_size,skills,vacancy_count,salary_count,median_salary,min_salary_count
+1,"[""microservices""]",115,31,300000.0,30
+1,"[""jenkins""]",123,32,270000.0,30
+1,"[""rabbitmq""]",428,77,255000.0,30
+1,"[""kubernetes""]",457,94,252500.0,30
+1,"[""kafka""]",951,160,250000.0,30
+1,"[""kotlin""]",555,138,250000.0,30
+1,"[""apache kafka""]",239,67,250000.0,30
+1,"[""elasticsearch""]",82,36,250000.0,30
+1,"[""nosql""]",79,35,250000.0,30
+1,"[""spring""]",424,79,240000.0,30

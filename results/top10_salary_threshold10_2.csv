@@ -1,0 +1,11 @@
+﻿stack_size,skills,vacancy_count,salary_count,median_salary,min_salary_count
+2,"[""maven"", ""microservices""]",16,10,374100.0,10
+2,"[""kubernetes"", ""spring""]",76,15,350000.0,10
+2,"[""spring"", ""spring framework""]",68,15,348000.0,10
+2,"[""gradle"", ""rest""]",34,10,345750.0,10
+2,"[""gradle"", ""kubernetes""]",26,10,325000.0,10
+2,"[""gradle"", ""maven""]",43,10,325000.0,10
+2,"[""microservices"", ""postgresql""]",69,18,317500.0,10
+2,"[""hibernate orm"", ""jenkins""]",19,10,304500.0,10
+2,"[""jenkins"", ""kafka""]",55,12,302250.0,10
+2,"[""kafka"", ""spring""]",132,36,300000.0,10

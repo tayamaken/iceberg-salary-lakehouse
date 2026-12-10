@@ -1,0 +1,5 @@
+﻿file_path,file_format,record_count
+file:///app/lakehouse/bronze_parquet/part-00000-61da0cef-de82-4b5d-9f4d-83ea51b7eec6-c000.snappy.parquet,PARQUET,57347
+file:///app/lakehouse/bronze_parquet/part-00001-61da0cef-de82-4b5d-9f4d-83ea51b7eec6-c000.snappy.parquet,PARQUET,57347
+file:///app/lakehouse/bronze_parquet/part-00002-61da0cef-de82-4b5d-9f4d-83ea51b7eec6-c000.snappy.parquet,PARQUET,57347
+file:///app/lakehouse/bronze_parquet/part-00003-61da0cef-de82-4b5d-9f4d-83ea51b7eec6-c000.snappy.parquet,PARQUET,57347

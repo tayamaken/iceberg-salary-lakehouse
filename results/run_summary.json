@@ -1,0 +1,111 @@
+{
+  "as_of": "2026-12-10",
+  "segment": {
+    "name_contains": "java",
+    "role": "Программист, разработчик"
+  },
+  "started_at": "2026-12-10T18:42:19.887545+00:00",
+  "versions": {
+    "pyspark": "3.5.7",
+    "pyiceberg": "0.10.0",
+    "pyarrow": "21.0.0"
+  },
+  "source": {
+    "path": "/input/it_vacancies_2024.csv",
+    "bytes": 847619384,
+    "sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65"
+  },
+  "bronze_rows": 229388,
+  "segment_rows": 6907,
+  "quality": {
+    "dq_required_fields": 0,
+    "dq_publication_date": 0,
+    "dq_normalized_skills": 0,
+    "dq_salary_numeric": 0,
+    "dq_salary_bounds": 0,
+    "dq_salary_currency_and_gross": 74,
+    "dq_salary_range": 3
+  },
+  "no_skills": 2176,
+  "duplicate_ids": 0,
+  "quarantined_rows": 0,
+  "silver_rows": 6907,
+  "salary_rows": 1611,
+  "hw3_salary_comparison": {
+    "1": {
+      "expected_groups": 175,
+      "reproduced_groups": 175,
+      "mismatches": 0
+    },
+    "2": {
+      "expected_groups": 1498,
+      "reproduced_groups": 1498,
+      "mismatches": 0
+    },
+    "3": {
+      "expected_groups": 4799,
+      "reproduced_groups": 4799,
+      "mismatches": 0
+    }
+  },
+  "gold_rows": 159467,
+  "hw3_frequency_comparison": {
+    "1": {
+      "groups": 1343,
+      "mismatches": 0
+    },
+    "2": {
+      "groups": 20635,
+      "mismatches": 0
+    },
+    "3": {
+      "groups": 137489,
+      "mismatches": 0
+    }
+  },
+  "versions_comparison": {
+    "hw3_snapshot": 8810318058523989688,
+    "current_snapshot": 208213201749151067,
+    "rows_hw3": 159467,
+    "rows_current": 159467,
+    "newly_visible_medians": 1511,
+    "changed_existing_medians": 0,
+    "changed_counts": 0,
+    "pyiceberg_tag_rows": 159467
+  },
+  "by_stack_size": [
+    {
+      "stack_size": 1,
+      "groups": 1343,
+      "medians10": 111
+    },
+    {
+      "stack_size": 2,
+      "groups": 20635,
+      "medians10": 683
+    },
+    {
+      "stack_size": 3,
+      "groups": 137489,
+      "medians10": 1502
+    }
+  ],
+  "tables": {
+    "bronze": {
+      "name": "bronze.vacancies",
+      "metadata": "file:///app/lakehouse/warehouse/bronze/vacancies/metadata/00001-d919c04b-111d-46c7-96ea-a10cc44da5fc.metadata.json",
+      "partition_spec": "[]"
+    },
+    "silver": {
+      "name": "silver.vacancies",
+      "metadata": "file:///app/lakehouse/warehouse/silver/vacancies/metadata/00002-ec8568f2-5afc-46c2-ad52-ed7f173d9193.metadata.json",
+      "partition_spec": "[\n  1000: publication_month: month(5)\n]"
+    },
+    "gold": {
+      "name": "gold.skill_salaries",
+      "metadata": "file:///app/lakehouse/warehouse/gold/skill_salaries/metadata/00004-5176c756-3066-4362-866a-b218378e6da7.metadata.json",
+      "partition_spec": "[]"
+    }
+  },
+  "elapsed_seconds": 167.74
+}

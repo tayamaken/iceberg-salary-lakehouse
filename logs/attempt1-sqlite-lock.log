@@ -1,0 +1,77 @@
+docker : 26/12/10 18:35:00 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using built
+in-java classes where applicable
+строка:2 знак:1
++ docker run --rm --name de-hw6-run --memory=1700m --mount 'type=bind,s ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (26/12/10 18:35:...here applicable:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+
+[Stage 0:>                                                          (0 + 1) / 1]
+
+[Stage 0:===========================================================(1 + 0) / 1]
+
+[Stage 2:>                                                          (0 + 2) / 4]
+
+[Stage 2:=============================>                             (2 + 2) / 4]
+
+[Stage 2:============================================>              (3 + 1) / 4]
+
+BRONZE 229388
+                                                                                
+26/12/10 18:36:20 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This beh
+avior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+
+[Stage 6:>                                                          (0 + 2) / 4]
+
+[Stage 6:=============================>                             (2 + 2) / 4]
+
+                                                                                
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1201, in _commit_impl
+    self.engine.dialect.do_commit(self.connection)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 954, in do_commit
+    dbapi_connection.commit()
+sqlite3.OperationalError: database is locked
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/app/src/pipeline.py", line 311, in <module>
+    run(parser.parse_args())
+  File "/app/src/pipeline.py", line 230, in run
+    silver_table = create_table(catalog, TABLES['silver'], arrow(silver), partition=True)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/src/pipeline.py", line 138, in create_table
+    table = catalog.create_table(name, schema=data.schema, properties={'format-version': '2', 'write.format.default': '
+parquet'})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/pyiceberg/catalog/sql.py", line 234, in create_table
+    session.commit()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2177, in commit
+    trans.commit(_to_root=True)
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction.commit>", line 2, in commit
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 1419, in commit
+    trans.commit()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2628, in commit
+    self._do_commit()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2733, in _do_commit
+    self._connection_commit_impl()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2704, in _connection_commit_impl
+    self.connection._commit_impl()
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1203, in _commit_impl
+    self._handle_dbapi_exception(e, None, None, None, None)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1201, in _commit_impl
+    self.engine.dialect.do_commit(self.connection)
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 954, in do_commit
+    dbapi_connection.commit()
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) database is locked
+(Background on this error at: https://sqlalche.me/e/21/e3q8)

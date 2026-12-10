@@ -1,0 +1,11 @@
+﻿combination,vacancy_count,median_salary,mean_salary,overall_median_salary,difference_from_overall,difference_percent,actual_count,actual_median
+hibernate orm + rabbitmq + spring boot,5,450000.0,436000.0,165000.0,285000.0,172.73,5,450000.0
+hibernate + kotlin + spring boot,7,425000.0,312857.14,165000.0,260000.0,157.58,7,425000.0
+hibernate + java + swagger,8,420000.0,349375.0,165000.0,255000.0,154.55,8,420000.0
+apache maven + hibernate orm + rabbitmq,6,420000.0,409166.67,165000.0,255000.0,154.55,6,420000.0
+apache kafka + docker + rest,5,420000.0,363000.0,165000.0,255000.0,154.55,5,420000.0
+apache kafka + hibernate + rest,5,420000.0,370000.0,165000.0,255000.0,154.55,5,420000.0
+apache kafka + hibernate + soap,5,420000.0,347000.0,165000.0,255000.0,154.55,5,420000.0
+apache kafka + java + soap,5,420000.0,363000.0,165000.0,255000.0,154.55,5,420000.0
+apache kafka + rabbitmq + soap,5,420000.0,363000.0,165000.0,255000.0,154.55,5,420000.0
+apache kafka + rabbitmq + spring,5,420000.0,363000.0,165000.0,255000.0,154.55,5,420000.0

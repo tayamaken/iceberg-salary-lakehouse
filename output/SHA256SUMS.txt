@@ -1,0 +1,2 @@
+1f379b5f0deeaf2639fee3fa47cd2862df48edaaa64674b40b389f21d43b8fa2  hw6_iceberg_tables.zip
+2c3a28eb8c61568bca4d6f1a4e8c1f1a59ebedfc2a275db5370ab80098475c64  hw6_iceberg_report.pdf

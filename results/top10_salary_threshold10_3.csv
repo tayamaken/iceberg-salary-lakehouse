@@ -1,0 +1,11 @@
+﻿stack_size,skills,vacancy_count,salary_count,median_salary,min_salary_count
+3,"[""kafka"", ""kubernetes"", ""spring""]",57,13,400000.0,10
+3,"[""kubernetes"", ""microservices"", ""spring boot""]",43,13,400000.0,10
+3,"[""docker"", ""spring"", ""spring framework""]",29,12,400000.0,10
+3,"[""hibernate"", ""kafka"", ""rest""]",23,12,400000.0,10
+3,"[""hibernate"", ""kafka"", ""spring""]",22,12,400000.0,10
+3,"[""kafka"", ""rest"", ""spring""]",32,12,400000.0,10
+3,"[""docker"", ""kubernetes"", ""spring""]",44,11,400000.0,10
+3,"[""hibernate"", ""rest"", ""spring""]",18,11,400000.0,10
+3,"[""hibernate"", ""spring"", ""spring framework""]",29,11,400000.0,10
+3,"[""kafka"", ""spring"", ""spring framework""]",27,11,400000.0,10

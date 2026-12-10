@@ -1,0 +1,11 @@
+﻿stack_size,skills,vacancy_count,salary_count,median_salary,min_salary_count
+3,"[""java"", ""postgresql"", ""spring framework""]",1054,350,106875.0,30
+3,"[""git"", ""java"", ""spring framework""]",596,194,151125.0,30
+3,"[""java"", ""spring framework"", ""sql""]",533,142,222500.0,30
+3,"[""hibernate orm"", ""java"", ""spring framework""]",529,227,65250.0,30
+3,"[""git"", ""java"", ""postgresql""]",518,211,152250.0,30
+3,"[""java"", ""kafka"", ""postgresql""]",511,98,240000.0,30
+3,"[""java"", ""kafka"", ""spring framework""]",499,79,240000.0,30
+3,"[""java"", ""postgresql"", ""spring boot""]",483,119,240000.0,30
+3,"[""hibernate orm"", ""java"", ""postgresql""]",422,228,65250.0,30
+3,"[""git"", ""java"", ""sql""]",411,124,200000.0,30

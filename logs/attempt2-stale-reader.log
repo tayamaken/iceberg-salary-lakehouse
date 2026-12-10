@@ -1,0 +1,64 @@
+docker : 26/12/10 18:37:33 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using built
+in-java classes where applicable
+строка:2 знак:502
++ ... e-lock.log; docker run --rm --name de-hw6-run --memory=1700m --mount  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (26/12/10 18:37:...here applicable:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+
+[Stage 0:>                                                          (0 + 1) / 1]
+
+[Stage 2:>                                                          (0 + 2) / 4]
+
+[Stage 2:>                                                          (0 + 4) / 4]
+
+[Stage 2:=============================>                             (2 + 2) / 4]
+
+[Stage 2:============================================>              (3 + 1) / 4]
+
+BRONZE 229388
+                                                                                
+26/12/10 18:39:08 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This beh
+avior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+
+[Stage 6:>                                                          (0 + 2) / 4]
+
+[Stage 6:=============================>                             (2 + 2) / 4]
+
+                                                                                
+
+[Stage 33:============================>                            (6 + 2) / 12]
+
+[Stage 33:======================================>                  (8 + 2) / 12]
+
+[Stage 33:==============================================>         (10 + 2) / 12]
+
+[Stage 35:=============================>                            (2 + 2) / 4]
+
+SILVER 6907 DQ {'dq_required_fields': 0, 'dq_publication_date': 0, 'dq_normalized_skills': 0, 'dq_salary_numeric': 0, 'dq_salary_bounds': 0, 'dq_salary_currency_and_gross': 74, 'dq_salary_range': 3}
+                                                                                
+Traceback (most recent call last):
+  File "/app/src/pipeline.py", line 318, in <module>
+    run(parser.parse_args())
+  File "/app/src/pipeline.py", line 243, in run
+    committed = spark.sql('SELECT * FROM lake.silver.vacancies')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/pyspark/sql/session.py", line 1631, in sql
+    return DataFrame(self._jsparkSession.sql(sqlQuery, litArgs), self)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/py4j/java_gateway.py", line 1322, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/pyspark/errors/exceptions/captured.py", line 185, in deco
+    raise converted from None
+pyspark.errors.exceptions.captured.AnalysisException: [TABLE_OR_VIEW_NOT_FOUND] The table or view `lake`.`silver`.`vaca
+ncies` cannot be found. Verify the spelling and correctness of the schema and catalog.
+If you did not qualify the name with a schema, verify the current_schema() output, or qualify the name with the correct
+ schema and catalog.
+To tolerate the error on drop use DROP VIEW IF EXISTS or DROP TABLE IF EXISTS.; line 1 pos 14;
+'Project [*]
++- 'UnresolvedRelation [lake, silver, vacancies], [], false
+
